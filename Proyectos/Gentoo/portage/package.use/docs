@@ -8,4 +8,6 @@
 app-text/zathura -seccomp wayland
 app-text/zathura-meta cb -epub
 app-text/poppler cairo
+app-text/xmlto X 
+x11-misc/xdg-utils X
 >=x11-libs/gdk-pixbuf-2.44.7 jpeg

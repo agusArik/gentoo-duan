@@ -51,7 +51,7 @@ media-libs/harfbuzz               abi_x86_32
 media-libs/lcms                   abi_x86_32
 media-libs/libdisplay-info        abi_x86_32
 media-libs/libepoxy               abi_x86_32
-media-libs/libglvnd               abi_x86_32
+media-libs/libglvnd               abi_x86_32 X
 media-libs/libjpeg-turbo          abi_x86_32
 media-libs/libogg                 abi_x86_32
 media-libs/libpng                 abi_x86_32
@@ -62,12 +62,12 @@ media-libs/libsndfile             abi_x86_32
 media-libs/libva                  abi_x86_32
 media-libs/libvorbis              abi_x86_32
 media-libs/libwebp                abi_x86_32
-media-libs/mesa                   abi_x86_32
+media-libs/mesa                   abi_x86_32 X
 media-libs/openal                 abi_x86_32
 media-libs/opus                   abi_x86_32
 media-libs/tiff                   abi_x86_32
 media-libs/vulkan-layers          abi_x86_32
-media-libs/vulkan-loader          abi_x86_32 layers
+media-libs/vulkan-loader          abi_x86_32 layers X
 media-sound/lame                  abi_x86_32
 media-sound/mpg123-base           abi_x86_32
 media-video/pipewire              abi_x86_32
@@ -102,9 +102,9 @@ virtual/libiconv                  abi_x86_32
 virtual/libintl                   abi_x86_32
 virtual/libudev                   abi_x86_32
 virtual/libusb                    abi_x86_32
-virtual/opengl                    abi_x86_32
+virtual/opengl                    abi_x86_32 X
 virtual/zlib                      abi_x86_32
-x11-libs/cairo                    abi_x86_32
+x11-libs/cairo                    abi_x86_32 X
 x11-libs/extest                   abi_x86_32
 x11-libs/gdk-pixbuf               abi_x86_32
 x11-libs/gtk+                     abi_x86_32
@@ -125,14 +125,14 @@ x11-libs/libXfixes                abi_x86_32
 x11-libs/libXft                   abi_x86_32
 x11-libs/libXi                    abi_x86_32
 x11-libs/libXinerama              abi_x86_32
-x11-libs/libxkbcommon             abi_x86_32
+x11-libs/libxkbcommon             abi_x86_32 X
 x11-libs/libXrandr                abi_x86_32
 x11-libs/libXrender               abi_x86_32
 x11-libs/libXScrnSaver            abi_x86_32
 x11-libs/libxshmfence             abi_x86_32
 x11-libs/libXtst                  abi_x86_32
 x11-libs/libXxf86vm               abi_x86_32
-x11-libs/pango                    abi_x86_32
+x11-libs/pango                    abi_x86_32 X
 x11-libs/pixman                   abi_x86_32
 x11-libs/xcb-util-keysyms         abi_x86_32
 x11-misc/colord                   abi_x86_32
