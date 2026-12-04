@@ -1,51 +1,44 @@
-gui-libs/scenefx
-gui-wm/mangowm
-gui-apps/wlr-randr
-gui-apps/wev 
-gui-apps/wtype 
-gui-apps/sway-audio-idle-inhibit
-
 */*::hyproverlay
-
-app-text/sioyek **
-app-text/zathura 
-app-text/zathura-cb
-app-text/zathura-pdf-poppler
-dev-libs/girara
-dev-libs/jemalloc
-dev-lang/rust-bin
-app-text/typst
-media-fonts/nerdfonts
-media-gfx/nsxiv
-
-x11-misc/rofi-calc
-x11-misc/rofi-emoji
-gui-apps/rofi-wayland
-
-media-video/obs-studio
-app-admin/keepassxc
-
-app-misc/brightnessctl 
-sys-power/auto-cpufreq 
-app-misc/anki
-net-misc/localsend-bin
-app-misc/nwg-look
-x11-apps/xcur2png
-app-text/tldr
-
-app-editors/neovim
-dev-lua/luv
-media-sound/qpwgraph
-app-shells/zsh
-app-shells/zsh-history-substring-search
-app-shells/zsh-autosuggestions
-app-shells/zsh-autocomplete
-
-dev-cpp/sdbus-c++
+*/*::steam-overlay
 app-office/calcure **
 dev-python/holidays **
+app-text/sioyek **
 
-*/*::steam-overlay
-games-util/game-device-udev-rules
-sys-libs/libudev-compat
-dev-python/holidays
+gui-libs/scenefx ~amd64
+gui-wm/mangowm ~amd64
+gui-apps/wlr-randr ~amd64
+gui-apps/wev ~amd64
+gui-apps/wtype ~amd64
+gui-apps/sway-audio-idle-inhibit ~amd64
+app-text/zathura ~amd64
+app-text/zathura-cb ~amd64
+app-text/zathura-pdf-poppler ~amd64
+dev-libs/girara ~amd64
+dev-libs/jemalloc ~amd64
+dev-lang/rust-bin ~amd64
+app-text/typst ~amd64
+media-fonts/nerdfonts ~amd64
+media-gfx/nsxiv ~amd64
+x11-misc/rofi-calc ~amd64
+x11-misc/rofi-emoji ~amd64
+gui-apps/rofi-wayland ~amd64
+media-video/obs-studio ~amd64
+app-admin/keepassxc ~amd64
+app-misc/brightnessctl ~amd64
+sys-power/auto-cpufreq ~amd64
+app-misc/anki ~amd64
+net-misc/localsend-bin ~amd64
+app-misc/nwg-look ~amd64
+x11-apps/xcur2png ~amd64
+app-text/tldr ~amd64
+app-editors/neovim ~amd64
+dev-lua/luv ~amd64
+media-sound/qpwgraph ~amd64
+app-shells/zsh ~amd64
+app-shells/zsh-history-substring-search ~amd64
+app-shells/zsh-autosuggestions ~amd64
+app-shells/zsh-autocomplete ~amd64
+dev-cpp/sdbus-c++ ~amd64
+games-util/game-device-udev-rules ~amd64
+sys-libs/libudev-compat ~amd64
+dev-python/holidays ~amd64
