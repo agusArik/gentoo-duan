@@ -128,6 +128,32 @@ se() {
     $EDITOR "$(fzf --color="light")"
 }
 
+# imitar sudoedit
+doasedit() {
+  [ $# -eq 1 ] || { echo "uso: doasedit <archivo>" >&2; return 1; }
+  local file=$1 tmp
+  tmp=$(mktemp --suffix="-${file:t}") || return 1
+
+  # Copiar el contenido actual si el archivo existe
+  if doas test -e "$file"; then
+    doas cat -- "$file" > "$tmp" || { rm -f -- "$tmp"; return 1; }
+  fi
+
+  nvim -- "$tmp"
+
+  # No escribir si no cambió nada (o si era nuevo y quedó vacío)
+  if doas test -e "$file"; then
+    if doas cmp -s -- "$tmp" "$file"; then
+      echo "Sin cambios."; rm -f -- "$tmp"; return 0
+    fi
+  elif [ ! -s "$tmp" ]; then
+    echo "Archivo vacío, no se creó."; rm -f -- "$tmp"; return 0
+  fi
+
+  doas tee -- "$file" > /dev/null < "$tmp"
+  rm -f -- "$tmp"
+}
+
 # ^[[A es flecha arriba
 # ^[[B es flecha abajo
 bindkey '^[[A' history-substring-search-up # or '\eOA'
