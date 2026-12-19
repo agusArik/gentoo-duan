@@ -1,0 +1,20 @@
+[Groups/0]
+# Nombre del grupo
+Name=Default
+# Distribución de teclado
+Default Layout=es
+# Método que se activa con Shift+Espacio
+DefaultIM=mozc
+
+[Groups/0/Items/0]
+# Teclado normal (método por defecto, desactivado)
+Name=keyboard-es
+Layout=
+
+[Groups/0/Items/1]
+# Japonés
+Name=mozc
+Layout=
+
+[GroupOrder]
+0=Default
