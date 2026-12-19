@@ -24,19 +24,19 @@ hl.config({
 					theme.love,
 					theme.iris,
 				},
-				angle = 90,
+				angle = 45,
 			},
 			inactive_border = theme.muted,
 		},
 	},
 
 	decoration = {
-		rounding = 5,
+		rounding = 10,
 		rounding_power = 2,
 
 		-- Change transparency of focused and unfocused windows
 		active_opacity = 1.0,
-		inactive_opacity = 0.8,
+		inactive_opacity = 0.6,
 
 		shadow = {
 			enabled = true,
