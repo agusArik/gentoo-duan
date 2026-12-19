@@ -25,19 +25,17 @@ hl.window_rule({
 	max_size = { 849, 477 },
 })
 
-hl.window_rule({ match = { class = "firefox" }, opacity = "1.0 override", workspace = "1 silent" })
-hl.window_rule({ match = { class = "^(blue).*$" }, opacity = "1.0 override" })
-hl.window_rule({ match = { class = "anki" }, opacity = "1.0 override", workspace = "4" })
+hl.window_rule({ match = { class = "firefox" }, workspace = "1 silent" })
+hl.window_rule({ match = { class = "anki" }, workspace = "4" })
 hl.window_rule({ match = { class = "^([Vv]irt.*)" }, opacity = "1.0 override", workspace = "4 silent" })
 hl.window_rule({ match = { class = ".*(KeePassXC)$" }, opacity = "1.0 override", workspace = "5" })
-hl.window_rule({ match = { class = "gimp" }, opacity = "1.0 override", workspace = "6 silent" })
-hl.window_rule({ match = { class = "^.*(obsproject).*" }, opacity = "1.0 override", workspace = "7" })
-hl.window_rule({ match = { class = "^.*(Nicotine)$" }, opacity = "1.0 override", workspace = "8 silent" })
-hl.window_rule({ match = { class = "^(discord)$" }, opacity = "1.0 override", workspace = "9" })
+hl.window_rule({ match = { class = "gimp" }, workspace = "6 silent" })
+hl.window_rule({ match = { class = "^.*(obsproject).*" }, workspace = "7" })
+hl.window_rule({ match = { class = "^.*(Nicotine)$" }, workspace = "8 silent" })
+hl.window_rule({ match = { class = "^(discord)$" }, workspace = "9" })
 hl.window_rule({ match = { class = "^[sS]team" }, opacity = "1.0 override", workspace = "9 silent" })
 hl.window_rule({
-	match = { class = "^(com.transmissionbt).*$" },
-	opacity = "1.0 override",
+	match = { class = "^(transmission)-*$" },
 	float = true,
 	workspace = "10 silent",
 })
@@ -45,11 +43,9 @@ hl.window_rule({
 hl.window_rule({ match = { class = "Nsxiv" }, float = true, opacity = "1.0 override" })
 hl.window_rule({ match = { class = "^(calibre).*$" }, opacity = "1.0 override" })
 hl.window_rule({ match = { class = "gcr-prompter" }, opacity = "1.0 override", float = true })
-hl.window_rule({ match = { class = "^([tT]hunar).*$" }, float = true })
+hl.window_rule({ match = { class = "^([tT]hunar).*$" }, opacity = "0.7 override", float = true })
 hl.window_rule({ match = { class = "^.*(pavucontrol)$" }, opacity = "1.0 override", float = true })
 hl.window_rule({ match = { class = "^(file).*$" }, opacity = "1.0 override", float = true })
-hl.window_rule({ match = { class = "^.*(mGBA).*$" }, opacity = "1.0 override" })
-hl.window_rule({ match = { class = "^(libreoffice)-*$" }, opacity = "1.0 override" })
 hl.window_rule({ match = { class = "xdg-desktop-portal-gtk" }, opacity = "1.0 override", float = true })
 
 -- Fix pinentry losing focus
