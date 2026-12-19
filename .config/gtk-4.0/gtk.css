@@ -1,0 +1,445 @@
+@define-color accent_bg_color #c4a7e7;
+@define-color accent_fg_color #191724;
+@define-color accent_color #c4a7e7;
+
+@define-color destructive_bg_color #eb6f92;
+@define-color destructive_fg_color #191724;
+@define-color destructive_color #eb6f92;
+
+@define-color success_bg_color #9ccfd8;
+@define-color success_fg_color #e0def4;
+@define-color success_color #9ccfd8;
+
+@define-color warning_bg_color #f6c177;
+@define-color warning_fg_color #e0def4;
+@define-color warning_color #f6c177;
+
+@define-color error_bg_color #eb6f92;
+@define-color error_fg_color #e0def4;
+@define-color error_color #eb6f92;
+
+@define-color window_bg_color #191724;
+@define-color window_fg_color #e0def4;
+
+@define-color view_bg_color #26233a;
+@define-color view_fg_color #e0def4;
+
+@define-color headerbar_bg_color #191724;
+@define-color headerbar_fg_color #e0def4;
+@define-color headerbar_backdrop_color @window_bg_color;
+@define-color headerbar_shade_color #191724;
+
+@define-color card_bg_color #1f1d2e;
+@define-color card_fg_color #e0def4;
+@define-color card_shade_color #1f1d2e;
+
+@define-color popover_bg_color #26233a;
+@define-color popover_fg_color #e0def4;
+
+@define-color sidebar_backdrop_color #26233A;
+@define-color sidebar_bg_color #26233A;
+@define-color sidebar_fg_color #e0def4;
+
+/* ═══════════════════════════════════════════════════════════════
+   Rosé Pine para apps GTK 4 SIN libadwaita
+   (pavucontrol, transmission-gtk, Nicotine+, ...)
+   Lo de arriba son los colores de libadwaita; esto pinta los
+   widgets del tema interno de GTK 4 con la misma paleta.
+   ═══════════════════════════════════════════════════════════════ */
+
+@define-color rp_base      #191724;
+@define-color rp_surface   #1f1d2e;
+@define-color rp_overlay   #26233a;
+@define-color rp_muted     #6e6a86;
+@define-color rp_subtle    #908caa;
+@define-color rp_text      #e0def4;
+@define-color rp_love      #eb6f92;
+@define-color rp_gold      #f6c177;
+@define-color rp_rose      #ebbcba;
+@define-color rp_pine      #31748f;
+@define-color rp_foam      #9ccfd8;
+@define-color rp_iris      #c4a7e7;
+@define-color rp_hl_low    #21202e;
+@define-color rp_hl_med    #403d52;
+@define-color rp_hl_high   #524f67;
+
+/* ── Ventanas y texto ─────────────────────────────────────────── */
+
+window,
+window.background,
+dialog,
+.background {
+  background-color: @rp_base;
+  color: @rp_text;
+}
+
+.dim-label,
+label.dim-label {
+  color: @rp_subtle;
+}
+
+selection,
+text selection,
+label selection {
+  background-color: alpha(@rp_iris, 0.35);
+  color: @rp_text;
+}
+
+separator {
+  background-color: @rp_hl_med;
+}
+
+frame > border,
+.frame {
+  border-color: @rp_hl_med;
+}
+
+/* ── Barra de título ──────────────────────────────────────────── */
+
+headerbar,
+.titlebar {
+  background-color: @rp_base;
+  background-image: none;
+  color: @rp_text;
+  border-color: @rp_hl_med;
+  box-shadow: inset 0 -1px @rp_hl_med;
+}
+
+headerbar:backdrop {
+  background-color: @rp_base;
+  color: @rp_subtle;
+}
+
+/* ── Botones ──────────────────────────────────────────────────── */
+
+button {
+  background-color: @rp_overlay;
+  background-image: none;
+  color: @rp_text;
+  border-color: @rp_hl_med;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+button:hover {
+  background-color: @rp_hl_med;
+}
+
+button:active,
+button:checked {
+  background-color: @rp_hl_high;
+  color: @rp_text;
+}
+
+button:focus-visible {
+  outline-color: alpha(@rp_iris, 0.6);
+}
+
+button:disabled {
+  background-color: @rp_surface;
+  color: @rp_muted;
+}
+
+button.flat,
+headerbar button {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+button.flat:hover,
+headerbar button:hover {
+  background-color: alpha(@rp_text, 0.08);
+}
+
+button.flat:checked,
+headerbar button:checked {
+  background-color: alpha(@rp_text, 0.14);
+}
+
+button.suggested-action {
+  background-color: @rp_iris;
+  color: @rp_base;
+  border-color: @rp_iris;
+}
+
+button.suggested-action:hover {
+  background-color: shade(@rp_iris, 1.08);
+}
+
+button.destructive-action {
+  background-color: @rp_love;
+  color: @rp_base;
+  border-color: @rp_love;
+}
+
+button.destructive-action:hover {
+  background-color: shade(@rp_love, 1.08);
+}
+
+/* ── Campos de texto ──────────────────────────────────────────── */
+
+entry,
+spinbutton,
+searchbar entry,
+textview,
+textview > text {
+  background-color: @rp_surface;
+  color: @rp_text;
+  border-color: @rp_hl_med;
+  box-shadow: none;
+}
+
+*:focus-visible {
+  outline-color: alpha(@rp_iris, 0.6);
+}
+
+entry:focus-within,
+spinbutton:focus-within {
+  border-color: @rp_iris;
+  outline-color: alpha(@rp_iris, 0.5);
+}
+
+entry placeholder,
+entry > text > placeholder {
+  color: @rp_muted;
+}
+
+/* ── Listas y tablas ──────────────────────────────────────────── */
+
+list,
+listview,
+columnview,
+treeview.view,
+.view {
+  background-color: @rp_surface;
+  color: @rp_text;
+}
+
+columnview > header > button,
+treeview.view header button {
+  background-color: @rp_overlay;
+  color: @rp_subtle;
+  border-color: @rp_hl_med;
+}
+
+row:hover,
+treeview.view:hover {
+  background-color: alpha(@rp_text, 0.05);
+}
+
+row:selected,
+listview > row:selected,
+columnview > listview > row:selected,
+treeview.view:selected {
+  background-color: alpha(@rp_iris, 0.3);
+  color: @rp_text;
+}
+
+/* ── Pestañas ─────────────────────────────────────────────────── */
+
+notebook > header {
+  background-color: @rp_base;
+  border-color: @rp_hl_med;
+}
+
+notebook > header > tabs > tab {
+  color: @rp_subtle;
+}
+
+notebook > header > tabs > tab:hover {
+  color: @rp_text;
+  background-color: alpha(@rp_text, 0.05);
+}
+
+notebook > header > tabs > tab:checked {
+  color: @rp_text;
+  box-shadow: inset 0 -3px @rp_iris;
+}
+
+notebook > stack:not(:only-child) {
+  background-color: @rp_base;
+}
+
+/* ── Menús, popovers y desplegables ───────────────────────────── */
+
+popover > contents,
+popover > arrow,
+popover.menu > contents {
+  background-color: @rp_overlay;
+  color: @rp_text;
+  border-color: @rp_hl_med;
+}
+
+popover modelbutton:hover,
+popover.menu modelbutton:hover {
+  background-color: @rp_hl_med;
+}
+
+tooltip,
+tooltip.background {
+  background-color: @rp_surface;
+  color: @rp_text;
+  border: 1px solid @rp_hl_high;
+}
+
+/* ── Controles deslizantes, barras y medidores ───────────────── */
+
+scale > trough,
+progressbar > trough,
+levelbar > trough {
+  background-color: @rp_overlay;
+  border-color: @rp_hl_med;
+}
+
+scale > trough > highlight,
+progressbar > trough > progress {
+  background-color: @rp_iris;
+  border-color: @rp_iris;
+}
+
+/* Perilla redonda también en las escalas con marcas (ej. volumen
+   de pavucontrol), que por defecto usan una forma de flecha. */
+scale > trough > slider,
+scale.marks-before > trough > slider,
+scale.marks-after > trough > slider {
+  background-color: @rp_text;
+  background-image: none;
+  -gtk-icon-source: none;
+  border: 2px solid @rp_iris;
+  border-radius: 9999px;
+  box-shadow: none;
+}
+
+scale > trough > slider:hover {
+  background-color: @rp_rose;
+}
+
+levelbar > trough > block.filled {
+  background-color: @rp_foam;
+  border-color: @rp_foam;
+}
+
+levelbar > trough > block.empty {
+  background-color: @rp_overlay;
+  border-color: @rp_hl_med;
+}
+
+/* ── Interruptores y casillas ─────────────────────────────────── */
+
+switch {
+  background-color: @rp_overlay;
+  border-color: @rp_hl_med;
+}
+
+switch:checked {
+  background-color: @rp_iris;
+}
+
+switch > slider {
+  background-color: @rp_text;
+  border-color: @rp_hl_high;
+  box-shadow: none;
+}
+
+check,
+radio {
+  background-color: @rp_surface;
+  background-image: none;
+  border-color: @rp_hl_high;
+  color: @rp_base;
+}
+
+check:checked,
+radio:checked {
+  background-color: @rp_iris;
+  border-color: @rp_iris;
+}
+
+/* ── Barras de desplazamiento ─────────────────────────────────── */
+
+scrollbar {
+  background-color: transparent;
+}
+
+scrollbar slider {
+  background-color: @rp_hl_high;
+}
+
+scrollbar slider:hover {
+  background-color: @rp_muted;
+}
+
+/* ── Tamaños compactos ────────────────────────────────────────── */
+
+button {
+  min-height: 20px;
+  padding: 3px 8px;
+}
+
+button.image-button,
+headerbar button.image-button {
+  min-width: 20px;
+  min-height: 20px;
+  padding: 4px;
+}
+
+entry,
+spinbutton,
+dropdown > button,
+combobox > box > button {
+  min-height: 26px;
+}
+
+dropdown > button,
+combobox > box > button {
+  padding: 2px 8px;
+}
+
+notebook > header > tabs > tab {
+  min-height: 24px;
+  padding: 2px 10px;
+}
+
+headerbar {
+  min-height: 36px;
+}
+
+scale > trough {
+  min-height: 4px;
+}
+
+scale > trough > slider,
+scale.marks-before > trough > slider,
+scale.marks-after > trough > slider {
+  min-width: 14px;
+  min-height: 14px;
+  margin: -7px;
+}
+
+levelbar > trough {
+  min-height: 4px;
+}
+
+switch {
+  min-height: 20px;
+}
+
+switch > slider {
+  min-width: 18px;
+  min-height: 18px;
+}
+
+check,
+radio {
+  min-width: 14px;
+  min-height: 14px;
+}
+
+expander-widget > box > title,
+expander > title {
+  min-height: 22px;
+}
+
+levelbar > trough > block {
+  min-height: 4px;
+}
