@@ -42,3 +42,4 @@ dev-cpp/sdbus-c++ ~amd64
 games-util/game-device-udev-rules ~amd64
 sys-libs/libudev-compat ~amd64
 dev-python/holidays ~amd64
+x11-themes/kvantum ~amd64

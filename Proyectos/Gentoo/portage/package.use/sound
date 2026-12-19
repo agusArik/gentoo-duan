@@ -1,3 +1,4 @@
 media-libs/libcanberra alsa
 media-sound/mpd pipewire
 media-sound/ncmpcpp taglib visualizer
+media-video/pipewire sound-server bluetooth
