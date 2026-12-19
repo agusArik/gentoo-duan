@@ -1,74 +1,170 @@
-@import "nord.css";
+@import "rosepine.css";
+
+/* ---------- Base ---------- */
 
 * {
   font-family: JetBrainsMono Nerd Font Propo;
-  font-size: 14px;
+  font-size: 13px;
+  font-weight: bold;
   border: none;
   border-radius: 0;
-  /*min-height: 0;*/
+  min-height: 0;
   margin: 0;
   padding: 0;
+  box-shadow: none;
 }
 
-#waybar {
-  background: @theme_bg_color;
-  color: @theme_fg_color;
+window#waybar {
+  background: alpha(@rp_base, 0.92);
+  color: @rp_text;
+  border-radius: 10px;
 }
-#window,
-#cpu,
-#mpd,
+
+tooltip {
+  background-color: @rp_surface;
+  border: 1px solid @rp_highlight_high;
+  border-radius: 8px;
+}
+
+tooltip label {
+  color: @rp_text;
+}
+
+/* ---------- Píldoras ---------- */
+
+#time,
+#workspaces,
+#hw,
+#misc,
+#tray {
+  background-color: @rp_surface;
+  border-radius: 8px;
+  margin: 4px 3px;
+  padding: 0 4px;
+}
+
+#time {
+  margin-left: 4px;
+}
+
+#tray {
+  margin-right: 4px;
+  padding: 0 8px;
+}
+
 #clock,
-#battery,
-#backlight,
 #wireplumber,
-#custom-notification,
-#tray,
-#custom-power {
-  padding: 0 0.5rem;
+#bluetooth,
+#temperature,
+#cpu,
+#memory,
+#battery,
+#backlight {
+  padding: 0 7px;
 }
 
-#tags,
-#workspaces {
-  padding-right: 0.5rem;
+/* ---------- Izquierda ---------- */
+
+#clock {
+  color: @rp_foam;
 }
 
-#tags button,
+#clock.date {
+  color: @rp_gold;
+}
+
 #workspaces button {
-  padding: 0 0.8rem; /*More horizontal padding for text */
-  font-weight: normal;
+  color: @rp_muted;
+  background: transparent;
+  padding: 0 6px;
+  min-width: 0;
+  transition: all 0.2s ease-in-out;
 }
 
-#tags button.active,
 #workspaces button.active {
-  background-color: @theme_base_color;
-  color: @theme_fg_color;
+  color: @rp_text;
 }
 
-#tags button.focused,
-#workspaces button.focused {
-  background-color: @theme_selected_bg_color;
-  color: @theme_selected_fg_color;
-  font-weight: bold;
-}
-
-#tags button.urgent,
 #workspaces button.urgent {
-  background-color: @warning_color;
-  color: @theme_selected_fg_color;
+  color: @rp_love;
   animation: blink 1s infinite;
 }
 
-#tags button:hover,
 #workspaces button:hover {
-  background-color: @unfocused_base_color;
-  color: @unfocused_selected_fg_color;
+  color: @rp_iris;
+  background: @rp_overlay;
+  border-radius: 6px;
 }
 
-/* Optional: Add subtle transition for hover effects */
-#tags button,
-#workspaces button {
-  transition: all 0.2s ease-in-out;
+/* ---------- Centro ---------- */
+
+#mpd {
+  color: @rp_foam;
+  padding: 0 8px;
 }
+
+#mpd.paused,
+#mpd.stopped,
+#mpd.disconnected {
+  color: @rp_muted;
+}
+
+/* ---------- Derecha ---------- */
+
+#wireplumber {
+  color: @rp_love;
+}
+
+#wireplumber.muted {
+  color: @rp_muted;
+}
+
+#bluetooth {
+  color: @rp_gold;
+}
+
+#bluetooth.off,
+#bluetooth.disabled {
+  color: @rp_muted;
+}
+
+#temperature {
+  color: @rp_rose;
+}
+
+#temperature.critical {
+  color: @rp_love;
+  animation: blink 1s infinite;
+}
+
+#cpu,
+#memory {
+  color: @rp_foam;
+}
+
+#battery {
+  color: @rp_text;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: @rp_foam;
+}
+
+#battery.warning:not(.charging) {
+  color: @rp_gold;
+}
+
+#battery.critical:not(.charging) {
+  color: @rp_love;
+  animation: blink 1s infinite;
+}
+
+#backlight {
+  color: @rp_iris;
+}
+
+/* ---------- Animación ---------- */
 
 @keyframes blink {
   0% {
@@ -80,16 +176,4 @@
   100% {
     opacity: 1;
   }
-}
-
-#battery.charging {
-  color: @success_color;
-}
-
-#battery.warning:not(.charging) {
-  color: @warning_color;
-}
-
-#custom-power {
-  color: @theme_selected_fg_color;
 }

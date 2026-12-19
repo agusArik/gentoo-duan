@@ -3,7 +3,7 @@ local fileManager = "Thunar"
 local menu = "rofi -show drun"
 local mainMod = "SUPER"
 local browser = "firefox-bin"
-local path = "~/.local/bin"
+local scriptPath = "~/.local/bin"
 
 hl.bind(
 	mainMod .. " + Q",
@@ -21,8 +21,8 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + A", hl.dsp.layout("togglesplit"))
 
 -- Invocación global de tmux sessionizer
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(path .. "/tmux-sessionizer.sh"))
-hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(path .. "/session-finder.sh"))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(scriptPath .. "/tmux-sessionizer.sh"))
+hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(scriptPath .. "/session-finder.sh"))
 
 -- Mount android device
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("simple-mtpfs /mnt/android"))
@@ -122,14 +122,14 @@ hl.bind("CTRL + period", hl.dsp.exec_cmd("dunstctl history-pop"))
 
 -- Utility
 -- Ask for zathura theme
-hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("chosen_zathura_theme.sh"))
+hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd(scriptPath .. "/chosen_zathura_theme.sh"))
 
 -- Screenshot keybindings NOTE: You may need to press Fn key as well
-hl.bind("Print", hl.dsp.exec_cmd(path .. "/screenshot.sh"))
+hl.bind("Print", hl.dsp.exec_cmd(scriptPath .. "/screenshot.sh"))
 
 hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("swaylock -f"))
 
-hl.bind(mainMod .. " + ALT + D", hl.dsp.exec_cmd(path .. "/dencript.sh"))
+hl.bind(mainMod .. " + ALT + D", hl.dsp.exec_cmd(scriptPath .. "/dencript.sh"))
 
 -- con esto logramos que los binds de hyprland pasen a una VM
 -- basicamente se togglea con super + escape

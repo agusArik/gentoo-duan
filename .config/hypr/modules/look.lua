@@ -1,4 +1,7 @@
+local theme = require("themes.rose-pine")
+
 hl.config({
+
 	general = {
 		gaps_in = 3,
 		gaps_out = 10,
@@ -14,13 +17,21 @@ hl.config({
 		col = {
 			-- active_border = { colors = { "rgb(5e81ac)", "rgba(2e3440ff)", "rgba(eceff4aa)" }, angle = 45 },
 			-- inactive_border = { colors = { "rgb(d8dee9)" } },
-			active_border = { colors = { "rgba(005577ff)" } },
-			inactive_border = { colors = { "rgba(201b14ff)" } },
+			active_border = {
+				colors = {
+					theme.rose,
+					theme.pine,
+					theme.love,
+					theme.iris,
+				},
+				angle = 90,
+			},
+			inactive_border = theme.muted,
 		},
 	},
 
 	decoration = {
-		rounding = 0,
+		rounding = 5,
 		rounding_power = 2,
 
 		-- Change transparency of focused and unfocused windows
@@ -28,7 +39,7 @@ hl.config({
 		inactive_opacity = 0.8,
 
 		shadow = {
-			enabled = false,
+			enabled = true,
 			range = 20,
 			offset = { 0, 2 },
 			render_power = 4,

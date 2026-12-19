@@ -10,7 +10,7 @@ display-run:                "";
 display-filebrowser:        "";
 display-window:             "";
 window-format:              "{w} {c}";
-icon-theme: "Tela-circle-nord";
+icon-theme: "rose-pine-icons";
 terminal: "foot";
 ssh-client: "ssh";
 ssh-command: "{terminal} -e {ssh-client} {host} [-p {port}]";
@@ -21,4 +21,4 @@ dpi: 120;
   }
 }
 
-@theme "./nord.rasi"
+@theme "./rose-pine.rasi"

@@ -1,6 +1,3 @@
-vim.opt.termguicolors = true
-vim.cmd.colorscheme("habamax")
-
 -- move config and plugin config to alternate files
 require("config.keymaps")
 require("config.options")
@@ -33,6 +30,10 @@ set_transparent()
 -- plugins
 
 vim.pack.add({
+	{
+		src = "https://github.com/rose-pine/neovim",
+		name = "rose-pine",
+	},
 	"https://github.com/MeanderingProgrammer/render-markdown.nvim",
 	"https://github.com/lewis6991/gitsigns.nvim",
 	{
@@ -254,3 +255,16 @@ do
 	})
 	vim.lsp.enable("efm")
 end
+
+vim.opt.termguicolors = true
+
+require("rose-pine").setup({
+	dim_inactive_windows = true,
+	extend_background_behind_borders = true,
+
+	styles = {
+		transparency = true,
+	},
+})
+
+vim.cmd("colorscheme rose-pine")
