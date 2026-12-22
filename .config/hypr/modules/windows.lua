@@ -35,7 +35,7 @@ hl.window_rule({ match = { class = "^.*(Nicotine)$" }, workspace = "8 silent" })
 hl.window_rule({ match = { class = "^(discord)$" }, workspace = "9" })
 hl.window_rule({ match = { class = "^[sS]team" }, opacity = "1.0 override", workspace = "9 silent" })
 hl.window_rule({
-	match = { class = "^(transmission)-*$" },
+	match = { class = "^transmission.*$" },
 	float = true,
 	workspace = "10 silent",
 })
