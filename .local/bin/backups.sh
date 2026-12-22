@@ -46,7 +46,7 @@ fi
 if rsync -aAXHv --delete --filter="merge $BACKUP_FILTER" \
 	--exclude=docker-volumes --exclude=ISO \
 	Descargas Documentos Imágenes Música Vídeos Escritorio Proyectos \
-	~/.local/share/Obsidian "$DEST"; then
+	~/.local/share/Obsidian ~/.themes ~/.icons "$DEST"; then
 
 	HOY=$(date +%c)
 	notify-send "Backup completo nwn" "$HOY"
