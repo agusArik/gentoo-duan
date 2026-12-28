@@ -15,7 +15,7 @@ hl.window_rule({
 hl.window_rule({
 	name = "apply-video",
 	match = {
-		tag = "mpv",
+		class = "mpv",
 	},
 	opacity = "1.0 override",
 	no_blur = true,
@@ -43,7 +43,7 @@ hl.window_rule({
 hl.window_rule({ match = { class = "Nsxiv" }, float = true, opacity = "1.0 override" })
 hl.window_rule({ match = { class = "^(calibre).*$" }, opacity = "1.0 override" })
 hl.window_rule({ match = { class = "gcr-prompter" }, opacity = "1.0 override", float = true })
-hl.window_rule({ match = { class = "^([tT]hunar).*$" }, opacity = "0.7 override", float = true })
+hl.window_rule({ match = { class = "^([tT]hunar).*$" }, opacity = "0.80 override 0.90 override", float = true })
 hl.window_rule({ match = { class = "^.*(pavucontrol)$" }, opacity = "1.0 override", float = true })
 hl.window_rule({ match = { class = "^(file).*$" }, opacity = "1.0 override", float = true })
 hl.window_rule({ match = { class = "xdg-desktop-portal-gtk" }, opacity = "1.0 override", float = true })

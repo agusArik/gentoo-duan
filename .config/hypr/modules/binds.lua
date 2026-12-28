@@ -5,10 +5,10 @@ local mainMod = "SUPER"
 local browser = "firefox-bin"
 local scriptPath = "~/.local/bin"
 
-hl.bind(
-	mainMod .. " + Q",
-	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
-)
+-- hl.bind(
+-- 	mainMod .. " + Q",
+-- 	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
+-- )
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
@@ -48,7 +48,7 @@ hl.bind(mainMod .. " + ALT + V", hl.dsp.exec_cmd("virt-manager"))
 hl.bind(mainMod .. " + ALT + C", hl.dsp.exec_cmd("code"))
 hl.bind(mainMod .. " + ALT + O", hl.dsp.exec_cmd("obs"))
 hl.bind(mainMod .. " + ALT + M", hl.dsp.exec_cmd(terminal .. " ncmpcpp"))
-hl.bind(mainMod .. " + ALT + H", hl.dsp.exec_cmd(terminal .. " htop"))
+hl.bind(mainMod .. " + ALT + H", hl.dsp.exec_cmd(terminal .. " btop"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
