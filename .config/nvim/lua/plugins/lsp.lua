@@ -120,6 +120,7 @@ vim.lsp.config("ts_ls", {})
 vim.lsp.config("bashls", {})
 vim.lsp.config("tinymist", {})
 vim.lsp.config("clangd", {})
+vim.lsp.config("nil", {})
 
 vim.lsp.enable({
 	"lua_ls",
@@ -128,4 +129,5 @@ vim.lsp.enable({
 	"clangd",
 	"tinymist",
 	"markdown_oxide",
+	"nil",
 })
