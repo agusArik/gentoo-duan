@@ -34,6 +34,7 @@ tooltip label {
 
 #time,
 #workspaces,
+#window,
 #hw,
 #misc,
 #tray {
@@ -94,6 +95,19 @@ tooltip label {
   color: @rp_iris;
   background: @rp_overlay;
   border-radius: 6px;
+}
+
+#window {
+  color: @rp_subtle;
+  padding: 0 10px;
+}
+
+/* Sin ventana enfocada: la píldora desaparece */
+window#waybar.empty #window,
+#window.empty {
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
 }
 
 /* ---------- Centro ---------- */

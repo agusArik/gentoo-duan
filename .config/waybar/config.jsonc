@@ -10,7 +10,7 @@
   "margin-left": 6,
   "margin-right": 6,
   "modules-left": [
-    "ext/workspaces"
+    "group/workspaceinfo"
   ],
   "modules-center": [
     "mpd"
@@ -41,10 +41,24 @@
       "backlight"
     ]
   },
+  "group/workspaceinfo": {
+    "orientation": "horizontal",
+    "modules": [
+      "ext/workspaces",
+      "hyprland/window"
+    ]
+  },
   "ext/workspaces": {
     "format": "{icon}",
     "ignore-hidden": true,
     "on-click": "activate"
+  },
+  "hyprland/window": {
+    "format": "{title}",
+    "max-length": 60,
+    "separate-outputs": true,
+    "icon": true,
+    "icon-size": 14
   },
   "clock": {
     "format": " {:%H:%M}",
