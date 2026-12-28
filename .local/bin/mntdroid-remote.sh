@@ -1,5 +1,3 @@
 #!/bin/sh
 
-IP=19
-
-sshfs arik@192.168.0.$IP:/storage/emulated/0 /mnt/android -p 8022
+sshfs arik@192.168.0.19:/storage/emulated/0 /mnt/android -p 8022
