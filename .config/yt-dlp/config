@@ -1,0 +1,6 @@
+-o "~/Vídeos/youtube-dl/%(uploader)s/%(title)s-[%(id)s].%(ext)s"
+--no-mtime
+--embed-subs
+--embed-thumbnail
+--embed-metadata
+--sponsorblock-mark "ALL"

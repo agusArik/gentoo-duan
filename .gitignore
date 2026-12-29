@@ -9,6 +9,7 @@
 # Ignora todo dentro de .config excepto lo declarado abajo
 .config/*
 !.config/dunst/
+!.config/yt-dlp/
 !.config/fontconfig/
 !.config/foot/
 !.config/hypr/
