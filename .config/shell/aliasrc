@@ -43,7 +43,6 @@ alias \
 	sdn="shutdown -h now" \
 	df='df -lH ' \
 	f="fastfetch" \
-	h="htop" \
 	tcopy="wl-copy --trim-newline" \
 	pcopy="pwd | wl-copy --trim-newline" \
 	dopdf="lowriter --headless --convert-to pdf " \
