@@ -202,15 +202,11 @@ do
 	local prettier_d = require("efmls-configs.formatters.prettier_d")
 	local eslint_d = require("efmls-configs.linters.eslint_d")
 
-	local fixjson = require("efmls-configs.formatters.fixjson")
-
 	local shellcheck = require("efmls-configs.linters.shellcheck")
 	local shfmt = require("efmls-configs.formatters.shfmt")
 
 	local nixfmt = require("efmls-configs.formatters.nixfmt")
 	local clangfmt = require("efmls-configs.formatters.clang_format")
-
-	local taplo = require("efmls-configs.formatters.taplo")
 
 	vim.lsp.config("efm", {
 		filetypes = {
@@ -238,18 +234,16 @@ do
 				css = { prettier_d },
 				html = { prettier_d },
 				markdown = { prettier_d },
+				json = { prettier_d, clangfmt },
 				astro = { prettier_d },
 				javascript = { eslint_d, prettier_d },
 				javascriptreact = { eslint_d, prettier_d },
-				json = { eslint_d, fixjson },
-				jsonc = { eslint_d, fixjson },
-				lua = { luacheck, stylua },
-				sh = { shellcheck, shfmt },
 				typescript = { eslint_d, prettier_d },
 				typescriptreact = { eslint_d, prettier_d },
+				lua = { luacheck, stylua },
+				sh = { shellcheck, shfmt },
 				nix = { nixfmt },
 				c = { clangfmt },
-				toml = { taplo },
 			},
 		},
 	})

@@ -189,9 +189,19 @@ vim.api.nvim_create_autocmd({ "BufReadPre", "BufNewFile" }, {
 })
 
 -- Fix Netrw not ignoring files in .gitignore
-vim.api.nvim_create_autocmd({ "FileType" }, {
-	pattern = { "netrw" },
+-- rewritten in lua
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = "netrw",
 	callback = function()
-		vim.cmd("let g:netrw_list_hide= netrw_gitignore#Hide() .. ',.git*,__pycache__'")
+		local patrones = {
+			vim.fn["netrw_gitignore#Hide"](),
+			[[^\.git]], -- .git/, .gitignore, .gitattributes...
+			[[^__pycache__/\=$]],
+		}
+		-- descartar vacíos: un elemento vacío ocultaría todo
+		patrones = vim.tbl_filter(function(p)
+			return p ~= ""
+		end, patrones)
+		vim.g.netrw_list_hide = table.concat(patrones, ",")
 	end,
 })
