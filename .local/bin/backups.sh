@@ -61,7 +61,7 @@ reanudar_monerod() {
 	fi
 }
 
-trap 'reanudar_monerod; notify-send "\nBackup cancelado por el usuario. nwn" ; exit 130' INT
+trap 'reanudar_monerod; notify-send "Backup cancelado por el usuario. nwn" ; exit 130' INT
 
 echo "Procediendo al backup nwn..."
 
@@ -80,7 +80,7 @@ cd "$HOME" || exit 1
 if rsync -aAXHv --delete --filter="merge $BACKUP_FILTER" \
 	--exclude=docker-volumes --exclude=ISO \
 	Descargas Documentos Imágenes Música Vídeos Escritorio Proyectos \
-	~/.local/share/Obsidian ~/.themes ~/.icons "$DEST"; then
+	~/.local/share/Obsidian ~/.themes ~/.icons ~/.ssh "$DEST"; then
 	ARCHIVOS_OK=1
 else
 	ARCHIVOS_OK=0
