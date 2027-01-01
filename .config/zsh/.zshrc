@@ -117,14 +117,14 @@ command_not_found_handler() {
 }
 
 con() {
-    cd ~/.config || exit
+    cd ~/.config || return
     selected_file=$(fzf) || return # Return if no selection
-    cd "$(dirname "$selected_file")" || exit
+    cd "$(dirname "$selected_file")" || return
     $EDITOR "$(basename "$selected_file")" # Open the file
 }
 
 se() {
-    cd ~/.local/bin || exit
+    cd ~/.local/bin || return
     $EDITOR "$(fzf)"
 }
 
