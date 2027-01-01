@@ -27,7 +27,7 @@ require("modules/input")
 require("modules/binds")
 require("modules/windows")
 
-hl.env("GTK_THEME", "rose-pine-gtk")
+hl.env("GTK_THEME", "rose-pine-moon-gtk")
 hl.env("HYPRCURSOR_THEME", "gentoo")
 hl.env("XCURSOR_THEME", "gentoo")
 hl.env("XCURSOR_SIZE", "24")

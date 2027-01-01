@@ -41,6 +41,7 @@ application/epub+zip=org.pwmt.zathura.desktop
 text/markdown=nvim.desktop
 text/calendar=nvim.desktop
 application/x-zerosize=nvim.desktop
+x-scheme-handler/discord=vesktop.desktop
 
 [Added Associations]
 application/zip=engrampa.desktop;

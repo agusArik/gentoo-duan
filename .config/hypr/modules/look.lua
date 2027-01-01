@@ -1,4 +1,4 @@
-local theme = require("themes.rose-pine")
+local theme = require("themes.rose-pine-moon")
 
 hl.config({
 

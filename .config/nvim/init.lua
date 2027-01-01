@@ -253,6 +253,8 @@ end
 vim.opt.termguicolors = true
 
 require("rose-pine").setup({
+	variant = "moon",
+	dark_variant = "moon",
 	dim_inactive_windows = true,
 	extend_background_behind_borders = true,
 
