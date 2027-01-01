@@ -118,14 +118,14 @@ command_not_found_handler() {
 
 con() {
     cd ~/.config || exit
-    selected_file=$(fzf --color="light") || return # Return if no selection
+    selected_file=$(fzf) || return # Return if no selection
     cd "$(dirname "$selected_file")" || exit
     $EDITOR "$(basename "$selected_file")" # Open the file
 }
 
 se() {
     cd ~/.local/bin || exit
-    $EDITOR "$(fzf --color="light")"
+    $EDITOR "$(fzf)"
 }
 
 # imitar sudoedit
